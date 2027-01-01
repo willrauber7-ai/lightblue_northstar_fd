@@ -1,3 +1,5 @@
+[English](README.md) | [Português brasileiro](README.pt-BR.md)
+
 `currently version:https://github.com/Zanieon/NorthstarMods/pull/12/commits/fe3fde3b362441a5ae07c7b43191b90b14880763`
 
 # Experimental Frontier Defense
